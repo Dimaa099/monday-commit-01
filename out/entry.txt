@@ -1,1 +1,0 @@
-fix: prod broke Monday because Friday's 4:59pm deploy had only ever met staging, and staging has no users, no data, and no Mondays
